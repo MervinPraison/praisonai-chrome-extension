@@ -29,7 +29,7 @@ jobs:
           python-version: '3.x'
 
       - name: Install PraisonAI UI
-        run: pip install aiui
+        run: pip install --upgrade "aiui>=0.3.189"
 
       - name: Build docs
         run: |
